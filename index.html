@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>admin.ymetryme.com — Y me Try me Operations &amp; Storefront Command Center</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,400;1,700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#171918',
+            charcoal: '#232624',
+            paper: '#F7F6F2',
+            stonewarm: '#ECEAE3',
+            sage: '#7B806C',
+            platinum: '#B8B9B2',
+            mutedink: '#6E716A',
+            hairline: '#DEDCD4',
+          },
+          fontFamily: {
+            display: ['Manrope', 'sans-serif'],
+            sans: ['DM Sans', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-paper text-obsidian font-sans antialiased selection:bg-obsidian selection:text-paper">
+
+  <!-- TOP ECOSYSTEM BAR -->
+  <div class="bg-obsidian text-[#ECEAE3] text-[10px] font-display font-semibold tracking-[0.14em] uppercase py-2 px-4 border-b border-white/10">
+    <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>ADMIN.YMETRYME.COM • BENGALURU FACTORY &amp; D2C COMMAND CENTER</span>
+      </div>
+      <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar max-w-full">
+        <a href="index.html" class="px-2.5 py-0.5 rounded text-[9px] font-bold text-platinum hover:text-white hover:bg-white/10">ymetryme.com</a>
+        <a href="cart.html" class="px-2.5 py-0.5 rounded text-[9px] font-bold text-platinum hover:text-white hover:bg-white/10">cart.ymetryme.com</a>
+        <a href="track.html" class="px-2.5 py-0.5 rounded text-[9px] font-bold text-platinum hover:text-white hover:bg-white/10">track.ymetryme.com</a>
+        <a href="investors.html" class="px-2.5 py-0.5 rounded text-[9px] font-bold text-platinum hover:text-white hover:bg-white/10">investors.ymetryme.com</a>
+        <a href="admin.html" class="px-2.5 py-0.5 rounded text-[9px] font-bold bg-paper text-obsidian">admin.ymetryme.com</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- STICKY ADMIN NAVBAR -->
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3.5">
+        <a href="index.html" aria-label="Y me Try me Home" class="flex items-center shrink-0">
+          <svg class="h-12 sm:h-14 w-auto" viewBox="0 0 360 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+            <title>Y ME TRY ME — ADMIN PANEL</title>
+            <defs>
+              <linearGradient id="ymtmAdminWordmarkGrad" x1="20" y1="98" x2="340" y2="98" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F43F3F" />
+                <stop offset="50%" stop-color="#FF6B3D" />
+                <stop offset="100%" stop-color="#FF9E53" />
+              </linearGradient>
+            </defs>
+            <g fill="#EAB344">
+              <rect x="125" y="71" width="110" height="3.2" rx="1" />
+              <rect x="122" y="59.5" width="116" height="9.5" rx="1" />
+              <rect x="120" y="55" width="120" height="2.8" rx="1" />
+              <circle cx="131" cy="64.2" r="2.1" fill="#F7F6F2" />
+              <polygon points="150,60.8 158,64.2 150,67.6 142,64.2" fill="#F7F6F2" />
+              <circle cx="166" cy="64.2" r="2.1" fill="#F7F6F2" />
+              <polygon points="180,60.5 189,64.2 180,67.9 171,64.2" fill="#F7F6F2" />
+              <circle cx="194" cy="64.2" r="2.1" fill="#F7F6F2" />
+              <polygon points="210,60.8 218,64.2 210,67.6 202,64.2" fill="#F7F6F2" />
+              <circle cx="229" cy="64.2" r="2.1" fill="#F7F6F2" />
+              <path d="M121 55L103 26L131 39L148 21L165 41L180 12L195 41L212 21L229 39L257 26L239 55H121Z" />
+            </g>
+            <text x="180" y="112" text-anchor="middle" fill="url(#ymtmAdminWordmarkGrad)" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="700" font-size="40" letter-spacing="2.5">Y ME TRY ME</text>
+            <text x="180" y="141" text-anchor="middle" font-family="'Manrope', 'DM Sans', sans-serif" font-weight="600" font-size="14.5" letter-spacing="5.2">
+              <tspan fill="#171918">ADMIN </tspan>
+              <tspan fill="#283593">CONSOLE</tspan>
+            </text>
+          </svg>
+        </a>
+        <span class="hidden md:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stonewarm border border-hairline text-[10px] font-display font-bold tracking-[0.14em] uppercase text-obsidian">
+          LIVE STORE SYNC ACTIVE
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <a href="index.html" target="_blank" class="px-3.5 py-2 bg-stonewarm border border-hairline rounded-lg text-[10px] font-display font-extrabold tracking-[0.12em] uppercase text-obsidian hover:border-obsidian transition">
+          VIEW LIVE STOREFRONT ↗
+        </a>
+        <button onclick="resetAdminDemoData()" class="px-3 py-2 bg-white border border-hairline rounded-lg text-[10px] font-display font-bold tracking-[0.1em] uppercase text-mutedink hover:text-red-700 hover:border-red-300 transition">
+          RESET DEMO DATA
+        </button>
+      </div>
+    </div>
+
+    <!-- MODULE NAVIGATION TABS -->
+    <div class="bg-stonewarm/80 border-t border-hairline">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2">
+        <button onclick="switchAdminTab('overview')" data-admin-tab="overview" class="admin-tab px-4 py-2 rounded-lg text-[11px] font-display font-extrabold tracking-[0.12em] uppercase transition shrink-0 bg-obsidian text-paper">
+          1. EXECUTIVE OVERVIEW
+        </button>
+        <button onclick="switchAdminTab('catalog')" data-admin-tab="catalog" class="admin-tab px-4 py-2 rounded-lg text-[11px] font-display font-extrabold tracking-[0.12em] uppercase transition shrink-0 bg-white text-obsidian border border-hairline hover:border-obsidian">
+          2. ADD PRODUCT &amp; STOCK BLOCKER
+        </button>
+        <button onclick="switchAdminTab('orders')" data-admin-tab="orders" class="admin-tab px-4 py-2 rounded-lg text-[11px] font-display font-extrabold tracking-[0.12em] uppercase transition shrink-0 bg-white text-obsidian border border-hairline hover:border-obsidian">
+          3. ORDERS &amp; DISPATCH
+        </button>
+        <button onclick="switchAdminTab('payments')" data-admin-tab="payments" class="admin-tab px-4 py-2 rounded-lg text-[11px] font-display font-extrabold tracking-[0.12em] uppercase transition shrink-0 bg-white text-obsidian border border-hairline hover:border-obsidian">
+          4. PAYMENTS &amp; GST LEDGER
+        </button>
+        <button onclick="switchAdminTab('returns')" data-admin-tab="returns" class="admin-tab px-4 py-2 rounded-lg text-[11px] font-display font-extrabold tracking-[0.12em] uppercase transition shrink-0 bg-white text-obsidian border border-hairline hover:border-obsidian">
+          5. RETURNS &amp; RTO DASHBOARD
+        </button>
+        <button onclick="switchAdminTab('feedbacks')" data-admin-tab="feedbacks" class="admin-tab px-4 py-2 rounded-lg text-[11px] font-display font-extrabold tracking-[0.12em] uppercase transition shrink-0 bg-white text-obsidian border border-hairline hover:border-obsidian">
+          6. CUSTOMER FEEDBACKS
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN ADMIN WORKSPACE -->
+  <main class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-8 sm:py-10 space-y-8">
+
+    <!-- TOP KPI SUMMARY STRIP (Always Visible) -->
+    <section class="grid grid-cols-2 lg:grid-cols-5 gap-3.5 sm:gap-4">
+      <div class="bg-white border border-hairline rounded-2xl p-4 sm:p-5">
+        <span class="text-[10px] font-display font-bold tracking-[0.16em] uppercase text-sage">GROSS REVENUE (MTD)</span>
+        <div id="kpiRevenue" class="font-display font-extrabold text-2xl sm:text-3xl text-obsidian mt-1">₹0</div>
+        <p class="text-[11px] text-emerald-800 font-semibold mt-1">↑ Direct Factory Margin 64%</p>
+      </div>
+      <div class="bg-white border border-hairline rounded-2xl p-4 sm:p-5">
+        <span class="text-[10px] font-display font-bold tracking-[0.16em] uppercase text-sage">ACTIVE ORDERS</span>
+        <div id="kpiOrders" class="font-display font-extrabold text-2xl sm:text-3xl text-obsidian mt-1">0</div>
+        <p id="kpiOrdersSub" class="text-[11px] text-mutedink mt-1">Bengaluru &amp; Pan-India</p>
+      </div>
+      <div class="bg-white border border-hairline rounded-2xl p-4 sm:p-5">
+        <span class="text-[10px] font-display font-bold tracking-[0.16em] uppercase text-sage">ACTIVE / BLOCKED SKUS</span>
+        <div id="kpiSkus" class="font-display font-extrabold text-2xl sm:text-3xl text-obsidian mt-1">12 / 0</div>
+        <p class="text-[11px] text-mutedink mt-1">Synced with ymetryme.com</p>
+      </div>
+      <div class="bg-white border border-hairline rounded-2xl p-4 sm:p-5">
+        <span class="text-[10px] font-display font-bold tracking-[0.16em] uppercase text-sage">RETURNS &amp; FIT SWAPS</span>
+        <div id="kpiReturns" class="font-display font-extrabold text-2xl sm:text-3xl text-obsidian mt-1">0</div>
+        <p class="text-[11px] text-amber-800 font-semibold mt-1">14.2% Return Rate (vs 28% Ind.)</p>
+      </div>
+      <div class="col-span-2 lg:col-span-1 bg-obsidian text-paper rounded-2xl p-4 sm:p-5">
+        <span class="text-[10px] font-display font-bold tracking-[0.16em] uppercase text-sage">CUSTOMER RATING</span>
+        <div id="kpiRating" class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">4.9 ★</div>
+        <p id="kpiFeedbackCount" class="text-[11px] text-platinum mt-1">Based on verified reviews</p>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 1: EXECUTIVE OVERVIEW                                           -->
+    <!-- =================================================================== -->
+    <section id="tab-overview" class="admin-panel space-y-6">
+      <!-- 4-Warehouse ERPNext Allocation Bar -->
+      <div class="bg-white border border-hairline rounded-2xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-hairline">
+          <div>
+            <span class="text-[10px] font-display font-bold tracking-[0.18em] uppercase text-sage">VERTICALLY INTEGRATED INVENTORY LEDGER</span>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-obsidian uppercase mt-0.5">4-WAREHOUSE LIVE STOCK DISTRIBUTION</h2>
+          </div>
+          <button onclick="switchAdminTab('catalog')" class="self-start sm:self-auto px-4 py-2 bg-obsidian text-paper text-[10px] font-display font-bold tracking-[0.14em] uppercase rounded-lg">
+            + ADD NEW PRODUCT / BLOCK STOCK →
+          </button>
+        </div>
+
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-xl bg-stonewarm/70 border border-hairline">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono font-bold text-obsidian bg-white px-2 py-0.5 rounded border border-hairline">Factory-WH</span>
+              <span class="text-[10px] font-display font-bold text-emerald-800 uppercase">PEENYA UNIT</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl text-obsidian mt-3">1,480 Units</div>
+            <p class="text-xs text-mutedink mt-1">Finished QC-passed shirts &amp; 260 GSM Slub Lycra trousers ready for dispatch.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-stonewarm/70 border border-hairline">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono font-bold text-obsidian bg-white px-2 py-0.5 rounded border border-hairline">Retail-1-WH</span>
+              <span class="text-[10px] font-display font-bold text-sage uppercase">INDIRANAGAR</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl text-obsidian mt-3">340 Units</div>
+            <p class="text-xs text-mutedink mt-1">100 Feet Road Flagship • 15-Min Master Tailor alteration desk active.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-stonewarm/70 border border-hairline">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono font-bold text-obsidian bg-white px-2 py-0.5 rounded border border-hairline">Retail-2-WH</span>
+              <span class="text-[10px] font-display font-bold text-sage uppercase">JAYANAGAR</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl text-obsidian mt-3">295 Units</div>
+            <p class="text-xs text-mutedink mt-1">4th Block Studio • High conversion on Giza Cotton &amp; Linen Co-ords.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-stonewarm/70 border border-hairline">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono font-bold text-obsidian bg-white px-2 py-0.5 rounded border border-hairline">Wholesale-WH + Ecom</span>
+              <span class="text-[10px] font-display font-bold text-obsidian uppercase">B2B &amp; D2C</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl text-obsidian mt-3">620 Units</div>
+            <p class="text-xs text-mutedink mt-1">Reserved for South India boutiques &amp; ymetryme.com express orders.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Orders & Recent Feedbacks Split -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 bg-white border border-hairline rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between pb-3.5 border-b border-hairline">
+            <h3 class="font-display font-extrabold text-sm tracking-[0.14em] uppercase text-obsidian">RECENT LIVE ORDERS</h3>
+            <button onclick="switchAdminTab('orders')" class="text-[10px] font-display font-bold uppercase text-sage hover:text-obsidian underline">MANAGE ALL →</button>
+          </div>
+          <div id="overviewRecentOrders" class="mt-4 space-y-3"></div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white border border-hairline rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between pb-3.5 border-b border-hairline">
+            <h3 class="font-display font-extrabold text-sm tracking-[0.14em] uppercase text-obsidian">LATEST CUSTOMER FEEDBACK</h3>
+            <button onclick="switchAdminTab('feedbacks')" class="text-[10px] font-display font-bold uppercase text-sage hover:text-obsidian underline">ALL REVIEWS →</button>
+          </div>
+          <div id="overviewRecentFeedback" class="mt-4 space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: ADD NEW PRODUCT (WITH PHOTOS) & BLOCK OUT-OF-STOCK SALES     -->
+    <!-- =================================================================== -->
+    <section id="tab-catalog" class="admin-panel hidden space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left (5/12): Add New Product & Photo Studio Form -->
+        <div class="lg:col-span-5 bg-white border border-hairline rounded-2xl p-5 sm:p-6 space-y-5">
+          <div class="pb-3.5 border-b border-hairline">
+            <span class="text-[10px] font-display font-bold tracking-[0.18em] uppercase text-sage">LIVE STOREFRONT PUBLISHER</span>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-obsidian uppercase mt-0.5">ADD NEW PRODUCT &amp; PHOTOS</h2>
+            <p class="text-xs text-mutedink mt-1">Upload studio photos or paste an image URL—publishes immediately to <strong class="text-obsidian">index.html</strong>.</p>
+          </div>
+
+          <form id="addProductForm" onsubmit="handleAdminAddProduct(event)" class="space-y-4">
+            <!-- Photo Upload Dropzone & Preview -->
+            <div>
+              <label class="block text-[10px] font-display font-bold tracking-[0.12em] uppercase text-obsidian mb-1.5">PRODUCT PHOTOGRAPHY (UPLOAD FILE OR URL) *</label>
+              <div class="grid grid-cols-12 gap-3 items-center">
+                <div class="col-span-4 aspect-[4/5] rounded-xl bg-stonewarm border border-hairline overflow-hidden flex items-center justify-center">
+                  <img id="newProdPreviewImg" src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=80" alt="Preview" class="w-full h-full object-cover" />
+                </div>
+                <div class="col-span-8 space-y-2.5">
+                  <label class="flex flex-col items-center justify-center p-3 border-2 border-dashed border-hairline hover:border-obsidian rounded-xl bg-paper cursor-pointer transition text-center">
+                    <span class="text-[10px] font-display font-extrabold uppercase text-obsidian">+ CHOOSE PHOTO FROM DEVICE</span>
+                    <span class="text-[10px] text-mutedink mt-0.5">JPG, PNG, WEBP (4:5 Portrait Recommended)</span>
+                    <input id="newProdFileInput" type="file" accept="image/*" onchange="handleAdminPhotoUpload(event)" class="hidden" />
+                  </label>
+                  <input
+                    id="newProdImageUrl"
+                    type="url"
+                    placeholder="Or paste high-res photo URL (https://...)"
+                    oninput="if(this.value) document.getElementById('newProdPreviewImg').src = this.value"
+                    class="w-full px-3 py-2 bg-paper border border-hairline rounded-lg text-xs focus:outline-none focus:border-obsidian"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">PRODUCT NAME *</label>
+                <input id="newProdName" type="text" required placeholder="e.g., Royal Espresso 2-Way Lycra Trousers" class="w-full px-3.5 py-2.5 bg-paper border border-hairline rounded-lg text-xs focus:outline-none focus:border-obsidian" />
+              </div>
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">SKU CODE *</label>
+                <input id="newProdSku" type="text" required placeholder="YMTM-PNT-LYC-BRN" class="w-full px-3.5 py-2.5 bg-paper border border-hairline rounded-lg text-xs font-mono uppercase focus:outline-none focus:border-obsidian" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5">
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">CATEGORY</label>
+                <select id="newProdCategory" onchange="updateDefaultSizesForCategory(this.value)" class="w-full px-3 py-2.5 bg-paper border border-hairline rounded-lg text-xs font-semibold">
+                  <option value="Shirts">Shirts</option>
+                  <option value="Pants">Pants</option>
+                  <option value="Co-ords">Co-ords</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">FABRIC</label>
+                <select id="newProdFabric" class="w-full px-3 py-2.5 bg-paper border border-hairline rounded-lg text-xs font-semibold">
+                  <option value="Slub Lycra">Slub Lycra</option>
+                  <option value="Cotton">Giza Cotton</option>
+                  <option value="Linen">Linen</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">OCCASION</label>
+                <select id="newProdStyle" class="w-full px-3 py-2.5 bg-paper border border-hairline rounded-lg text-xs font-semibold">
+                  <option value="Formal">Formal</option>
+                  <option value="Casual">Casual</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5">
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">SELLING PRICE (₹) *</label>
+                <input id="newProdPrice" type="number" required value="1699" min="299" class="w-full px-3 py-2.5 bg-paper border border-hairline rounded-lg text-xs font-bold" />
+              </div>
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">MRP (₹) *</label>
+                <input id="newProdMrp" type="number" required value="2299" min="299" class="w-full px-3 py-2.5 bg-paper border border-hairline rounded-lg text-xs" />
+              </div>
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">BADGE TAG</label>
+                <select id="newProdTag" class="w-full px-3 py-2.5 bg-paper border border-hairline rounded-lg text-xs font-semibold">
+                  <option value="NEW DROP">NEW DROP</option>
+                  <option value="SLUB LYCRA">SLUB LYCRA</option>
+                  <option value="BESTSELLER">BESTSELLER</option>
+                  <option value="FACTORY DIRECT">FACTORY DIRECT</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">FABRIC &amp; GSM SPEC *</label>
+                <input id="newProdGsm" type="text" required value="2-Way Stretch Lycra • 260 GSM" class="w-full px-3 py-2 bg-paper border border-hairline rounded-lg text-xs" />
+              </div>
+              <div>
+                <label class="block text-[10px] font-display font-bold uppercase mb-1">SIZE MATRIX (COMMA SEPARATED)</label>
+                <input id="newProdSizes" type="text" required value="S/38, M/40, L/42, XL/44" class="w-full px-3 py-2 bg-paper border border-hairline rounded-lg text-xs font-mono" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[10px] font-display font-bold uppercase mb-1">TAILORING &amp; DRAPE DESCRIPTION</label>
+              <textarea id="newProdDesc" rows="2" placeholder="Engineered in our Bengaluru factory with 4-way stretch recovery and wrinkle-resistant finish." class="w-full px-3.5 py-2 bg-paper border border-hairline rounded-lg text-xs"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 bg-obsidian text-paper font-display font-extrabold text-[11px] tracking-[0.16em] uppercase rounded-xl hover:bg-charcoal transition shadow-md">
+              + PUBLISH PRODUCT TO LIVE STOREFRONT
+            </button>
+          </form>
+        </div>
+
+        <!-- Right (7/12): Live Catalog Inventory & Out-of-Stock Sales Blocker -->
+        <div class="lg:col-span-7 bg-white border border-hairline rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3.5 border-b border-hairline">
+            <div>
+              <span class="text-[10px] font-display font-bold tracking-[0.18em] uppercase text-sage">REAL-TIME SALES LOCK CONTROL</span>
+              <h2 class="font-display font-extrabold text-lg sm:text-xl text-obsidian uppercase mt-0.5">INVENTORY &amp; OUT-OF-STOCK BLOCKER</h2>
+              <p class="text-xs text-mutedink mt-0.5">Toggle any product to <strong class="text-red-700">OUT OF STOCK</strong> to immediately block customer orders on the live website.</p>
+            </div>
+            <input
+              type="search"
+              placeholder="Filter SKUs..."
+              oninput="renderAdminCatalogList(this.value)"
+              class="px-3.5 py-2 bg-paper border border-hairline rounded-lg text-xs w-full sm:w-52 focus:outline-none focus:border-obsidian"
+            />
+          </div>
+
+          <div id="adminCatalogList" class="space-y-3 max-h-[780px] overflow-y-auto pr-1">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 3: ORDER TRACKING & FACTORY DISPATCH TELEMETRY                  -->
+    <!-- =================================================================== -->
+    <section id="tab-orders" class="admin-panel hidden space-y-5">
+      <div class="bg-white border border-hairline rounded-2xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-hairline">
+          <div>
+            <span class="text-[10px] font-display font-bold tracking-[0.18em] uppercase text-sage">ECOM-WH &amp; B2B FULFILLMENT PIPELINE</span>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-obsidian uppercase mt-0.5">LIVE ORDERS &amp; DISPATCH TRACKER</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="filterAdminOrders('ALL')" class="px-3 py-1.5 rounded-lg bg-obsidian text-paper text-[10px] font-display font-bold uppercase">ALL ORDERS</button>
+            <button onclick="filterAdminOrders('Tailoring QC')" class="px-3 py-1.5 rounded-lg bg-stonewarm text-obsidian text-[10px] font-display font-bold uppercase">TAILORING QC</button>
+            <button onclick="filterAdminOrders('Dispatched')" class="px-3 py-1.5 rounded-lg bg-stonewarm text-obsidian text-[10px] font-display font-bold uppercase">DISPATCHED</button>
+            <button onclick="filterAdminOrders('Delivered')" class="px-3 py-1.5 rounded-lg bg-stonewarm text-obsidian text-[10px] font-display font-bold uppercase">DELIVERED</button>
+          </div>
+        </div>
+
+        <div class="mt-5 overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-stonewarm text-obsidian font-display font-bold uppercase text-[10px] tracking-[0.1em]">
+              <tr>
+                <th class="py-3 px-3.5 rounded-tl-lg">Order ID &amp; Date</th>
+                <th class="py-3 px-3.5">Customer &amp; City</th>
+                <th class="py-3 px-3.5">Items &amp; Tailoring Note</th>
+                <th class="py-3 px-3.5">Amount</th>
+                <th class="py-3 px-3.5">Fulfillment Stage</th>
+                <th class="py-3 px-3.5 rounded-tr-lg text-right">Update Status</th>
+              </tr>
+            </thead>
+            <tbody id="adminOrdersTableBody" class="divide-y divide-hairline"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 4: PAYMENTS & GST SETTLEMENT LEDGER                             -->
+    <!-- =================================================================== -->
+    <section id="tab-payments" class="admin-panel hidden space-y-5">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white border border-hairline rounded-2xl p-5">
+          <span class="text-[10px] font-display font-bold uppercase text-sage">VERIFIED UPI &amp; CARD SETTLEMENTS</span>
+          <div id="paySettledTotal" class="font-display font-extrabold text-2xl text-obsidian mt-1">₹0</div>
+          <p class="text-xs text-emerald-800 mt-1">0% Marketplace Commission (Direct D2C)</p>
+        </div>
+        <div class="bg-white border border-hairline rounded-2xl p-5">
+          <span class="text-[10px] font-display font-bold uppercase text-sage">COD / B2B CREDIT PENDING</span>
+          <div id="payPendingTotal" class="font-display font-extrabold text-2xl text-amber-800 mt-1">₹0</div>
+          <p class="text-xs text-mutedink mt-1">Auto-locks B2B accounts past 45 days</p>
+        </div>
+        <div class="bg-white border border-hairline rounded-2xl p-5">
+          <span class="text-[10px] font-display font-bold uppercase text-sage">COLLECTED APPAREL GST</span>
+          <div id="payGstTotal" class="font-display font-extrabold text-2xl text-obsidian mt-1">₹0</div>
+          <p class="text-xs text-mutedink mt-1">HSN 6205 (Shirts) &amp; HSN 6203 (Trousers)</p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-hairline rounded-2xl p-5 sm:p-6">
+        <h2 class="font-display font-extrabold text-lg text-obsidian uppercase pb-3.5 border-b border-hairline">PAYMENT GATEWAY &amp; B2B REMITTANCE LOG</h2>
+        <div class="mt-4 overflow-x-auto">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-stonewarm text-obsidian font-display font-bold uppercase text-[10px] tracking-[0.1em]">
+              <tr>
+                <th class="py-3 px-3.5">Transaction / UTR</th>
+                <th class="py-3 px-3.5">Order ID</th>
+                <th class="py-3 px-3.5">Channel &amp; Method</th>
+                <th class="py-3 px-3.5">Gross Amount</th>
+                <th class="py-3 px-3.5">Payment Status</th>
+                <th class="py-3 px-3.5 text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody id="adminPaymentsTableBody" class="divide-y divide-hairline"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 5: RETURNS, FIT EXCHANGES & RTO DASHBOARD                       -->
+    <!-- =================================================================== -->
+    <section id="tab-returns" class="admin-panel hidden space-y-5">
+      <div class="bg-white border border-hairline rounded-2xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-hairline">
+          <div>
+            <span class="text-[10px] font-display font-bold tracking-[0.18em] uppercase text-sage">REVERSE LOGISTICS &amp; BENGALURU ALTERATION DESK</span>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-obsidian uppercase mt-0.5">RETURNS &amp; SIZE EXCHANGE DASHBOARD</h2>
+          </div>
+          <span class="px-3 py-1.5 rounded-lg bg-stonewarm text-[10px] font-display font-bold uppercase text-obsidian">
+            FACTORY COGS BUFFER: ₹110 AVG REVERSE LOGISTICS
+          </span>
+        </div>
+
+        <div id="adminReturnsList" class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 6: CUSTOMER & BOUTIQUE FEEDBACKS                                -->
+    <!-- =================================================================== -->
+    <section id="tab-feedbacks" class="admin-panel hidden space-y-5">
+      <div class="bg-white border border-hairline rounded-2xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-hairline">
+          <div>
+            <span class="text-[10px] font-display font-bold tracking-[0.18em] uppercase text-sage">D2C BUYERS • INDIRANAGAR &amp; JAYANAGAR STORES • B2B BOUTIQUES</span>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-obsidian uppercase mt-0.5">CUSTOMER FEEDBACK &amp; QUALITY REVIEWS</h2>
+          </div>
+        </div>
+
+        <div id="adminFeedbackList" class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- TOAST -->
+  <div id="toastNotification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="bg-obsidian text-paper px-5 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-2.5 text-xs font-display font-semibold tracking-wide">
+      <span class="w-2 h-2 rounded-full bg-sage shrink-0"></span>
+      <span id="toastMessage">Saved</span>
+    </div>
+  </div>
+
+  <!-- Shared Storefront Engine + Admin Controller -->
+  <script src="app.js"></script>
+  <script>
+    // ========================================================================
+    // Standalone Fallback Engine (Runs cleanly even when app.js isn't bundled)
+    // ========================================================================
+    const ADMIN_CUSTOM_PRODUCTS_KEY = 'ymtm_custom_products_v1';
+    const ADMIN_STOCK_OVERRIDES_KEY = 'ymtm_stock_overrides_v1';
+
+    if (typeof window.PRODUCTS === 'undefined') {
+      window.PRODUCTS = [
+        {
+          id: 'ymtm-01',
+          sku: 'YMTM-PNT-SLB-BLK',
+          name: 'Obsidian 4-Way Slub Lycra Trousers',
+          category: 'Pants',
+          fabric: 'Slub Lycra',
+          style: 'Formal',
+          tag: 'SLUB LYCRA',
+          price: 1699,
+          mrp: 2299,
+          gsmSpec: '4-Way Slub Lycra • 260 GSM',
+          sizes: ['30', '32', '34', '36'],
+          defaultSize: '32',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=85',
+          description: 'Signature Bengaluru factory-milled Slub Lycra with high-recovery stretch.'
+        },
+        {
+          id: 'ymtm-02',
+          sku: 'YMTM-SH-GIZA-WHT',
+          name: 'Architectural Giza Cotton Crisp White Shirt',
+          category: 'Shirts',
+          fabric: 'Cotton',
+          style: 'Formal',
+          tag: 'BESTSELLER',
+          price: 1499,
+          mrp: 1999,
+          gsmSpec: '100% Long-Staple Giza Cotton • 140 GSM',
+          sizes: ['S/38', 'M/40', 'L/42', 'XL/44'],
+          defaultSize: 'M/40',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=85',
+          description: 'Cut on our 43" chest Quiet Luxury block with genuine mother-of-pearl buttons.'
+        },
+        {
+          id: 'ymtm-03',
+          sku: 'YMTM-SH-LIN-OLV',
+          name: 'Sage Olive European Flax Linen Shirt',
+          category: 'Shirts',
+          fabric: 'Linen',
+          style: 'Casual',
+          tag: 'NEW DROP',
+          price: 1799,
+          mrp: 2399,
+          gsmSpec: '70% European Flax Linen / 30% Cotton • 165 GSM',
+          sizes: ['S/38', 'M/40', 'L/42', 'XL/44'],
+          defaultSize: 'M/40',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85',
+          description: 'Enzyme-washed for buttery softness out of the box.'
+        },
+        {
+          id: 'ymtm-04',
+          sku: 'YMTM-PNT-CHN-STN',
+          name: 'Warm Stone Tapered Gurkha Chinos',
+          category: 'Pants',
+          fabric: 'Cotton',
+          style: 'Casual',
+          tag: 'FACTORY DIRECT',
+          price: 1899,
+          mrp: 2499,
+          gsmSpec: 'Combed Cotton Satin Twill • 280 GSM',
+          sizes: ['30', '32', '34', '36'],
+          defaultSize: '32',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85',
+          description: 'Double-pleated tailored chinos featuring twin side-buckle waist adjusters.'
+        },
+        {
+          id: 'ymtm-05',
+          sku: 'YMTM-SH-OVS-CHR',
+          name: 'Charcoal Heavyweight Boxy Overshirt',
+          category: 'Shirts',
+          fabric: 'Cotton',
+          style: 'Casual',
+          tag: 'NEW DROP',
+          price: 1999,
+          mrp: 2599,
+          gsmSpec: 'Heavy Brushed Cotton Twill • 240 GSM',
+          sizes: ['S/38', 'M/40', 'L/42', 'XL/44'],
+          defaultSize: 'L/42',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85',
+          description: 'Versatile layering overshirt with matte horn buttons.'
+        },
+        {
+          id: 'ymtm-06',
+          sku: 'YMTM-PNT-SLB-NVY',
+          name: 'Midnight Navy Slub Lycra Tailored Trousers',
+          category: 'Pants',
+          fabric: 'Slub Lycra',
+          style: 'Formal',
+          tag: 'BESTSELLER',
+          price: 1699,
+          mrp: 2299,
+          gsmSpec: '4-Way Slub Lycra • 260 GSM',
+          sizes: ['30', '32', '34', '36'],
+          defaultSize: '32',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=85',
+          description: 'Wrinkle-resistant navy formal trousers with subtle slub texture.'
+        },
+        {
+          id: 'ymtm-07',
+          sku: 'YMTM-CRD-LIN-SND',
+          name: 'Sandstone Linen Resort Shirt & Trouser Co-ord',
+          category: 'Co-ords',
+          fabric: 'Linen',
+          style: 'Casual',
+          tag: 'FACTORY DIRECT',
+          price: 2499,
+          mrp: 3299,
+          gsmSpec: 'Pure Linen-Cotton Slub • 175 GSM',
+          sizes: ['S/38', 'M/40', 'L/42', 'XL/44'],
+          defaultSize: 'M/40',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=900&q=85',
+          description: 'Two-piece relaxed Cuban collar shirt and drawstring trouser set.'
+        },
+        {
+          id: 'ymtm-08',
+          sku: 'YMTM-SH-TWL-BLU',
+          name: 'Ice Blue Herringbone Executive Shirt',
+          category: 'Shirts',
+          fabric: 'Cotton',
+          style: 'Formal',
+          tag: 'BESTSELLER',
+          price: 1549,
+          mrp: 2099,
+          gsmSpec: '2-Ply Supima Herringbone • 145 GSM',
+          sizes: ['S/38', 'M/40', 'L/42', 'XL/44'],
+          defaultSize: 'M/40',
+          outOfStock: false,
+          blockedSizes: [],
+          image: 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85',
+          description: 'Fine micro-herringbone weave that resists creasing.'
+        }
+      ];
+
+      try {
+        const customList = JSON.parse(localStorage.getItem(ADMIN_CUSTOM_PRODUCTS_KEY)) || [];
+        customList.forEach(cp => {
+          if (!window.PRODUCTS.some(p => p.id === cp.id)) window.PRODUCTS.unshift(cp);
+        });
+        const overrides = JSON.parse(localStorage.getItem(ADMIN_STOCK_OVERRIDES_KEY)) || {};
+        window.PRODUCTS.forEach(p => {
+          if (overrides[p.id]) {
+            p.outOfStock = Boolean(overrides[p.id].outOfStock);
+            p.blockedSizes = overrides[p.id].blockedSizes || [];
+          }
+        });
+      } catch (e) {}
+    }
+
+    function persistFallbackCatalog() {
+      try {
+        const customList = PRODUCTS.filter(p => p.id.startsWith('ymtm-17'));
+        localStorage.setItem(ADMIN_CUSTOM_PRODUCTS_KEY, JSON.stringify(customList));
+        const overrides = {};
+        PRODUCTS.forEach(p => {
+          if (p.outOfStock || (p.blockedSizes && p.blockedSizes.length > 0)) {
+            overrides[p.id] = {
+              outOfStock: Boolean(p.outOfStock),
+              blockedSizes: p.blockedSizes || []
+            };
+          }
+        });
+        localStorage.setItem(ADMIN_STOCK_OVERRIDES_KEY, JSON.stringify(overrides));
+      } catch (e) {}
+    }
+
+    if (typeof window.formatINR !== 'function') {
+      window.formatINR = function(amount) {
+        return '₹' + Number(amount || 0).toLocaleString('en-IN');
+      };
+    }
+
+    if (typeof window.showToast !== 'function') {
+      let fallbackToastTimer = null;
+      window.showToast = function(message) {
+        const toast = document.getElementById('toastNotification');
+        const text = document.getElementById('toastMessage');
+        if (!toast || !text) return;
+        text.textContent = message;
+        toast.classList.remove('opacity-0', 'translate-y-3');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(fallbackToastTimer);
+        fallbackToastTimer = setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-3');
+        }, 3000);
+      };
+    }
+
+    if (typeof window.adminAddProduct !== 'function') {
+      window.adminAddProduct = function(newProduct) {
+        PRODUCTS.unshift(newProduct);
+        persistFallbackCatalog();
+      };
+    }
+
+    if (typeof window.adminToggleProductOutOfStock !== 'function') {
+      window.adminToggleProductOutOfStock = function(productId) {
+        const p = PRODUCTS.find(x => x.id === productId);
+        if (!p) return false;
+        p.outOfStock = !p.outOfStock;
+        persistFallbackCatalog();
+        return p.outOfStock;
+      };
+    }
+
+    if (typeof window.adminToggleSizeOutOfStock !== 'function') {
+      window.adminToggleSizeOutOfStock = function(productId, size) {
+        const p = PRODUCTS.find(x => x.id === productId);
+        if (!p) return;
+        p.blockedSizes = p.blockedSizes || [];
+        const idx = p.blockedSizes.indexOf(size);
+        if (idx > -1) p.blockedSizes.splice(idx, 1);
+        else p.blockedSizes.push(size);
+        persistFallbackCatalog();
+      };
+    }
+
+    if (typeof window.adminDeleteProduct !== 'function') {
+      window.adminDeleteProduct = function(productId) {
+        const idx = PRODUCTS.findIndex(x => x.id === productId);
+        if (idx > -1) {
+          PRODUCTS.splice(idx, 1);
+          persistFallbackCatalog();
+        }
+      };
+    }
+
+    // ========================================================================
+    // Y me Try me — Admin Command Center Controller
+    // ========================================================================
+    const ADMIN_ORDERS_KEY = 'ymtm_admin_orders_v1';
+    const ADMIN_RETURNS_KEY = 'ymtm_admin_returns_v1';
+    const ADMIN_FEEDBACK_KEY = 'ymtm_admin_feedback_v1';
+
+    const DEFAULT_ORDERS = [
+      {
+        orderId: 'YMTM-2026-8412',
+        customerName: 'Rohan Kulkarni',
+        city: 'Bengaluru',
+        pincode: '560038',
+        channel: 'ymetryme.com (D2C)',
+        itemsSummary: 'Obsidian 4-Way Slub Lycra Trousers (32) x1, Giza White Shirt (M/40) x1',
+        tailoringNote: 'Custom Hem: 30" Inseam (Clean Break)',
+        totalPaid: 3198,
+        paymentMethod: 'UPI Instant (GPay)',
+        paymentStatus: 'Verified',
+        utr: 'UTR63349182041',
+        status: 'Tailoring QC',
+        timestamp: '30 Nov 2026, 04:15 PM'
+      },
+      {
+        orderId: 'YMTM-2026-8409',
+        customerName: 'Siddharth Nair',
+        city: 'Kochi',
+        pincode: '682016',
+        channel: 'ymetryme.com (D2C)',
+        itemsSummary: 'Sage Olive European Flax Linen Shirt (L/42) x2',
+        tailoringNote: 'Standard 43" Chest Architectural Block',
+        totalPaid: 3598,
+        paymentMethod: 'Credit Card',
+        paymentStatus: 'Verified',
+        utr: 'UTR63348819204',
+        status: 'Dispatched',
+        timestamp: '30 Nov 2026, 11:40 AM'
+      },
+      {
+        orderId: 'YMTM-B2B-1044',
+        customerName: 'Maison Menswear Boutique',
+        city: 'Mysuru',
+        pincode: '570001',
+        channel: 'Wholesale B2B',
+        itemsSummary: 'Slub Lycra Trousers Assorted (24 Units) + Giza Shirts (18 Units)',
+        tailoringNote: '7-Day Factory Restock Batch #19',
+        totalPaid: 48600,
+        paymentMethod: 'B2B 30-Day Credit',
+        paymentStatus: 'Pending',
+        utr: 'INV-B2B-2026-1044',
+        status: 'Dispatched',
+        timestamp: '29 Nov 2026, 06:20 PM'
+      },
+      {
+        orderId: 'YMTM-2026-8395',
+        customerName: 'Vikramaditya Rao',
+        city: 'Hyderabad',
+        pincode: '500081',
+        channel: 'ymetryme.com (D2C)',
+        itemsSummary: 'Sandstone Linen Resort Co-ord (M/40) x1',
+        tailoringNote: 'Master Tailor: Shorten Sleeve by 0.75"',
+        totalPaid: 2499,
+        paymentMethod: 'Cash on Delivery (COD)',
+        paymentStatus: 'Pending',
+        utr: 'COD-BLUEDART-9921',
+        status: 'Delivered',
+        timestamp: '28 Nov 2026, 02:10 PM'
+      }
+    ];
+
+    const DEFAULT_RETURNS = [
+      {
+        returnId: 'RET-2026-309',
+        orderId: 'YMTM-2026-8371',
+        customerName: 'Karthik Shetty (Bengaluru)',
+        productName: 'Architectural Giza Cotton Crisp White Shirt (L/42)',
+        reason: 'Snitch-to-YMTM Fit Swap (Customer requested Size Down to M/40 43" Chest)',
+        type: 'Size Exchange',
+        refundAmount: 1499,
+        status: 'Exchange Approved'
+      },
+      {
+        returnId: 'RET-2026-304',
+        orderId: 'YMTM-2026-8340',
+        customerName: 'Anirudh Menon (Chennai)',
+        productName: 'Midnight Navy Slub Lycra Trousers (34)',
+        reason: 'Inseam length adjustment — opted for complimentary Bengaluru hemming',
+        type: 'Tailoring Return',
+        refundAmount: 1699,
+        status: 'QC Inspection'
+      }
+    ];
+
+    const DEFAULT_FEEDBACKS = [
+      {
+        id: 'FB-01',
+        customerName: 'Pranav Deshmukh',
+        location: 'Indiranagar 100ft Rd Store • Verified Buyer',
+        productName: 'Obsidian 4-Way Slub Lycra Trousers',
+        rating: 5,
+        comment: 'The 260 GSM Slub Lycra stretch is unreal. I wore it for a 10-hour flight from BLR to Delhi and walked straight into a client pitch without a single knee crease. Got it hemmed in 15 mins at the Indiranagar store.',
+        date: '29 Nov 2026',
+        featured: true,
+        reply: 'Thank you Pranav! Crafted directly in our Bengaluru unit with high-recovery Lycra.'
+      },
+      {
+        id: 'FB-02',
+        customerName: 'Abhishek Gowda',
+        location: 'Jayanagar 4th Block Studio • Verified Buyer',
+        productName: 'Architectural Giza Cotton Crisp White Shirt',
+        rating: 5,
+        comment: 'Normally I buy L in fast-fashion brands because M feels tight on shoulders, but Y me Try me M/40 (43" chest) drapes like an Italian luxury shirt. Zero transparency and mother-of-pearl buttons feel super solid.',
+        date: '27 Nov 2026',
+        featured: true,
+        reply: ''
+      },
+      {
+        id: 'FB-03',
+        customerName: 'Suresh Pai — Pai Menswear',
+        location: 'Mangaluru • B2B Wholesale Partner',
+        productName: 'Sage Olive European Flax Linen Shirt',
+        rating: 5,
+        comment: 'Restocked 30 pieces in 6 days flat from the Bengaluru factory. Zero dead-stock bundles and 100% of our initial lot sold out at full MRP.',
+        date: '25 Nov 2026',
+        featured: false,
+        reply: ''
+      }
+    ];
+
+    let adminOrders = [];
+    let adminReturns = [];
+    let adminFeedbacks = [];
+    let orderStatusFilter = 'ALL';
+
+    function loadAdminData() {
+      try {
+        adminOrders = JSON.parse(localStorage.getItem(ADMIN_ORDERS_KEY)) || [...DEFAULT_ORDERS];
+        adminReturns = JSON.parse(localStorage.getItem(ADMIN_RETURNS_KEY)) || [...DEFAULT_RETURNS];
+        adminFeedbacks = JSON.parse(localStorage.getItem(ADMIN_FEEDBACK_KEY)) || [...DEFAULT_FEEDBACKS];
+
+        // Also pull latest live checkout order from track.ymetryme.com if not already synced
+        const liveLastOrder = JSON.parse(localStorage.getItem('ymtm_last_order_v1'));
+        if (liveLastOrder && !adminOrders.some(o => o.orderId === liveLastOrder.orderId)) {
+          adminOrders.unshift({
+            orderId: liveLastOrder.orderId,
+            customerName: liveLastOrder.customerName || 'Online Customer',
+            city: liveLastOrder.city || 'Bengaluru',
+            pincode: liveLastOrder.pincode || '560038',
+            channel: 'cart.ymetryme.com (Live Checkout)',
+            itemsSummary: `${liveLastOrder.itemCount} Garment(s) from Storefront`,
+            tailoringNote: 'Synced from Live Cart',
+            totalPaid: liveLastOrder.totalPaid || 1699,
+            paymentMethod: liveLastOrder.paymentMethod || 'UPI Instant',
+            paymentStatus: 'Verified',
+            utr: 'UTR' + Math.floor(10000000000 + Math.random() * 89999999999),
+            status: 'Tailoring QC',
+            timestamp: liveLastOrder.timestamp || 'Just now'
+          });
+          saveAdminData();
+        }
+      } catch (e) {
+        adminOrders = [...DEFAULT_ORDERS];
+        adminReturns = [...DEFAULT_RETURNS];
+        adminFeedbacks = [...DEFAULT_FEEDBACKS];
+      }
+    }
+
+    function saveAdminData() {
+      try {
+        localStorage.setItem(ADMIN_ORDERS_KEY, JSON.stringify(adminOrders));
+        localStorage.setItem(ADMIN_RETURNS_KEY, JSON.stringify(adminReturns));
+        localStorage.setItem(ADMIN_FEEDBACK_KEY, JSON.stringify(adminFeedbacks));
+      } catch (e) {}
+    }
+
+    function resetAdminDemoData() {
+      adminOrders = [...DEFAULT_ORDERS];
+      adminReturns = [...DEFAULT_RETURNS];
+      adminFeedbacks = [...DEFAULT_FEEDBACKS];
+      saveAdminData();
+      refreshAllAdminViews();
+      showToast('Admin demo telemetry restored');
+    }
+
+    // Tab Switcher
+    function switchAdminTab(tabName) {
+      document.querySelectorAll('.admin-panel').forEach(p => p.classList.add('hidden'));
+      const target = document.getElementById(`tab-${tabName}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.admin-tab').forEach(btn => {
+        const active = btn.getAttribute('data-admin-tab') === tabName;
+        btn.classList.toggle('bg-obsidian', active);
+        btn.classList.toggle('text-paper', active);
+        btn.classList.toggle('bg-white', !active);
+        btn.classList.toggle('text-obsidian', !active);
+        btn.classList.toggle('border', !active);
+        btn.classList.toggle('border-hairline', !active);
+      });
+    }
+
+    // Photo Upload Handler (FileReader -> Data URL stored in localStorage)
+    let uploadedPhotoDataUrl = '';
+    function handleAdminPhotoUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        uploadedPhotoDataUrl = e.target.result;
+        document.getElementById('newProdPreviewImg').src = uploadedPhotoDataUrl;
+        showToast(`Loaded photo: ${file.name}`);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function updateDefaultSizesForCategory(cat) {
+      const sizeInput = document.getElementById('newProdSizes');
+      if (!sizeInput) return;
+      sizeInput.value = cat === 'Pants' ? '30, 32, 34, 36' : 'S/38, M/40, L/42, XL/44';
+    }
+
+    // Add New Product to Live Storefront
+    function handleAdminAddProduct(e) {
+      e.preventDefault();
+      const name = document.getElementById('newProdName').value.trim();
+      const sku = document.getElementById('newProdSku').value.trim().toUpperCase();
+      const category = document.getElementById('newProdCategory').value;
+      const fabric = document.getElementById('newProdFabric').value;
+      const style = document.getElementById('newProdStyle').value;
+      const price = Number(document.getElementById('newProdPrice').value);
+      const mrp = Number(document.getElementById('newProdMrp').value);
+      const tag = document.getElementById('newProdTag').value;
+      const gsmSpec = document.getElementById('newProdGsm').value.trim();
+      const sizes = document.getElementById('newProdSizes').value.split(',').map(s => s.trim()).filter(Boolean);
+      const description = document.getElementById('newProdDesc').value.trim() || 'Crafted in our Bengaluru facility with uncompromising quality and architectural drape.';
+      const urlVal = document.getElementById('newProdImageUrl').value.trim();
+      const finalImage = uploadedPhotoDataUrl || urlVal || 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=85';
+
+      const newProduct = {
+        id: 'ymtm-' + Date.now(),
+        sku,
+        name,
+        category,
+        fabric,
+        style,
+        tag,
+        price,
+        mrp: Math.max(mrp, price),
+        gsmSpec,
+        sizes: sizes.length ? sizes : ['M/40', 'L/42'],
+        defaultSize: sizes[0] || 'M/40',
+        curated: true,
+        isNew: true,
+        outOfStock: false,
+        blockedSizes: [],
+        image: finalImage,
+        description
+      };
+
+      if (typeof adminAddProduct === 'function') {
+        adminAddProduct(newProduct);
+      }
+
+      e.target.reset();
+      uploadedPhotoDataUrl = '';
+      document.getElementById('newProdPreviewImg').src = 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=80';
+      refreshAllAdminViews();
+      showToast(`Published "${name}" to live storefront!`);
+    }
+
+    // Render Inventory & Out-of-Stock Blocker List
+    function renderAdminCatalogList(searchFilter = '') {
+      const container = document.getElementById('adminCatalogList');
+      if (!container) return;
+
+      const q = searchFilter.trim().toLowerCase();
+      const list = PRODUCTS.filter(p => !q || p.name.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q));
+
+      container.innerHTML = list.map(product => {
+        const isBlocked = Boolean(product.outOfStock);
+        const blockedSizes = product.blockedSizes || [];
+
+        return `
+          <div class="p-4 rounded-xl border ${isBlocked ? 'bg-red-50/60 border-red-200' : 'bg-paper border-hairline'} flex flex-col sm:flex-row gap-4 justify-between items-start sm:items-center">
+            <div class="flex items-center gap-3.5 min-w-0">
+              <img src="${product.image}" alt="${product.name}" class="w-14 h-16 rounded-lg object-cover bg-stonewarm shrink-0 ${isBlocked ? 'grayscale opacity-75' : ''}" />
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-[10px] font-mono font-bold text-mutedink">${product.sku}</span>
+                  <span class="px-2 py-0.5 rounded text-[9px] font-display font-bold uppercase ${isBlocked ? 'bg-red-700 text-white' : 'bg-emerald-100 text-emerald-900'}">
+                    ${isBlocked ? 'SALES BLOCKED (OUT OF STOCK)' : 'LIVE & SELLING'}
+                  </span>
+                </div>
+                <h4 class="font-display font-bold text-sm text-obsidian truncate mt-0.5">${product.name}</h4>
+                <p class="text-[11px] text-sage font-semibold">${product.gsmSpec} • ${formatINR(product.price)}</p>
+
+                <!-- Per-Size Stock Blocker Pills -->
+                <div class="mt-2 flex flex-wrap items-center gap-1.5">
+                  <span class="text-[9px] font-display font-bold uppercase text-mutedink mr-1">SIZE LOCKS:</span>
+                  ${product.sizes.map(sz => {
+                    const szBlocked = isBlocked || blockedSizes.includes(sz);
+                    return `
+                      <button
+                        onclick="handleToggleSizeStock('${product.id}', '${sz}')"
+                        title="Click to block/unblock size ${sz}"
+                        class="px-2 py-0.5 rounded text-[9px] font-display font-bold uppercase border transition ${szBlocked ? 'bg-red-100 text-red-800 border-red-300 line-through' : 'bg-white text-obsidian border-hairline hover:border-obsidian'}"
+                      >
+                        ${sz}
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+            </div>
+
+            <div class="flex sm:flex-col items-end gap-2 shrink-0 w-full sm:w-auto justify-between sm:justify-end border-t sm:border-t-0 pt-2.5 sm:pt-0 border-hairline">
+              <button
+                onclick="handleToggleProductStock('${product.id}')"
+                class="px-3.5 py-2 rounded-lg text-[10px] font-display font-extrabold tracking-[0.1em] uppercase transition ${isBlocked ? 'bg-emerald-700 text-white hover:bg-emerald-800' : 'bg-red-700 text-white hover:bg-red-800'}"
+              >
+                ${isBlocked ? '✓ UNBLOCK & RESTOCK' : '⊘ BLOCK AS OUT OF STOCK'}
+              </button>
+              ${product.id.startsWith('ymtm-17') ? `<button onclick="handleDeleteCustomProduct('${product.id}')" class="text-[10px] font-display font-bold uppercase text-mutedink hover:text-red-700">Delete Custom SKU</button>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function handleToggleProductStock(productId) {
+      if (typeof adminToggleProductOutOfStock === 'function') {
+        const nowBlocked = adminToggleProductOutOfStock(productId);
+        refreshAllAdminViews();
+        showToast(nowBlocked ? 'Product blocked as OUT OF STOCK on live site!' : 'Product restocked & live for orders!');
+      }
+    }
+
+    function handleToggleSizeStock(productId, size) {
+      if (typeof adminToggleSizeOutOfStock === 'function') {
+        adminToggleSizeOutOfStock(productId, size);
+        refreshAllAdminViews();
+        showToast(`Updated size ${size} stock availability`);
+      }
+    }
+
+    function handleDeleteCustomProduct(productId) {
+      if (typeof adminDeleteProduct === 'function') {
+        adminDeleteProduct(productId);
+        refreshAllAdminViews();
+        showToast('Removed custom product from catalog');
+      }
+    }
+
+    // Orders & Payments Rendering
+    function filterAdminOrders(status) {
+      orderStatusFilter = status;
+      renderAdminOrdersTable();
+    }
+
+    function updateAdminOrderStatus(orderId, newStatus) {
+      const ord = adminOrders.find(o => o.orderId === orderId);
+      if (!ord) return;
+      ord.status = newStatus;
+      saveAdminData();
+      refreshAllAdminViews();
+      showToast(`Order ${orderId} updated to "${newStatus}"`);
+    }
+
+    function markPaymentVerified(orderId) {
+      const ord = adminOrders.find(o => o.orderId === orderId);
+      if (!ord) return;
+      ord.paymentStatus = 'Verified';
+      saveAdminData();
+      refreshAllAdminViews();
+      showToast(`Payment verified for ${orderId}`);
+    }
+
+    function renderAdminOrdersTable() {
+      const tbody = document.getElementById('adminOrdersTableBody');
+      const overviewBox = document.getElementById('overviewRecentOrders');
+      const filtered = orderStatusFilter === 'ALL' ? adminOrders : adminOrders.filter(o => o.status === orderStatusFilter);
+
+      if (tbody) {
+        tbody.innerHTML = filtered.map(ord => `
+          <tr class="hover:bg-paper/70">
+            <td class="py-3.5 px-3.5">
+              <div class="font-mono font-bold text-obsidian">${ord.orderId}</div>
+              <div class="text-[10px] text-mutedink">${ord.timestamp}</div>
+            </td>
+            <td class="py-3.5 px-3.5">
+              <div class="font-bold text-obsidian">${ord.customerName}</div>
+              <div class="text-[11px] text-mutedink">${ord.city} (${ord.pincode}) • ${ord.channel}</div>
+            </td>
+            <td class="py-3.5 px-3.5 max-w-xs">
+              <div class="text-obsidian font-medium">${ord.itemsSummary}</div>
+              <div class="text-[10px] text-sage font-semibold mt-0.5">✂ ${ord.tailoringNote}</div>
+            </td>
+            <td class="py-3.5 px-3.5 font-display font-extrabold text-obsidian">${formatINR(ord.totalPaid)}</td>
+            <td class="py-3.5 px-3.5">
+              <span class="px-2.5 py-1 rounded-md text-[10px] font-display font-bold uppercase ${ord.status === 'Delivered' ? 'bg-emerald-100 text-emerald-900' : ord.status === 'Dispatched' ? 'bg-blue-100 text-blue-900' : 'bg-amber-100 text-amber-900'}">
+                ${ord.status}
+              </span>
+            </td>
+            <td class="py-3.5 px-3.5 text-right">
+              <select onchange="updateAdminOrderStatus('${ord.orderId}', this.value)" class="px-2.5 py-1.5 bg-paper border border-hairline rounded-lg text-[11px] font-semibold">
+                <option value="Tailoring QC" ${ord.status === 'Tailoring QC' ? 'selected' : ''}>Tailoring QC</option>
+                <option value="Dispatched" ${ord.status === 'Dispatched' ? 'selected' : ''}>Dispatched</option>
+                <option value="Delivered" ${ord.status === 'Delivered' ? 'selected' : ''}>Delivered</option>
+              </select>
+            </td>
+          </tr>
+        `).join('');
+      }
+
+      if (overviewBox) {
+        overviewBox.innerHTML = adminOrders.slice(0, 4).map(ord => `
+          <div class="p-3.5 rounded-xl bg-paper border border-hairline flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-[11px] font-bold text-obsidian">${ord.orderId}</span>
+                <span class="px-2 py-0.5 rounded text-[9px] font-display font-bold uppercase bg-stonewarm text-obsidian">${ord.status}</span>
+              </div>
+              <p class="text-xs font-semibold text-obsidian truncate mt-0.5">${ord.customerName} — ${ord.itemsSummary}</p>
+            </div>
+            <span class="font-display font-extrabold text-sm text-obsidian shrink-0">${formatINR(ord.totalPaid)}</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderAdminPaymentsTable() {
+      const tbody = document.getElementById('adminPaymentsTableBody');
+      if (!tbody) return;
+
+      let settled = 0;
+      let pending = 0;
+      adminOrders.forEach(o => {
+        if (o.paymentStatus === 'Verified') settled += Number(o.totalPaid || 0);
+        else pending += Number(o.totalPaid || 0);
+      });
+      const gst = Math.round((settled + pending) - (settled + pending) / 1.12);
+
+      document.getElementById('paySettledTotal').textContent = formatINR(settled);
+      document.getElementById('payPendingTotal').textContent = formatINR(pending);
+      document.getElementById('payGstTotal').textContent = formatINR(gst);
+
+      tbody.innerHTML = adminOrders.map(ord => `
+        <tr class="hover:bg-paper/70">
+          <td class="py-3 px-3.5 font-mono text-[11px] font-bold text-obsidian">${ord.utr}</td>
+          <td class="py-3 px-3.5 font-mono text-xs">${ord.orderId}</td>
+          <td class="py-3 px-3.5">${ord.paymentMethod}</td>
+          <td class="py-3 px-3.5 font-display font-extrabold">${formatINR(ord.totalPaid)}</td>
+          <td class="py-3 px-3.5">
+            <span class="px-2 py-0.5 rounded text-[10px] font-display font-bold uppercase ${ord.paymentStatus === 'Verified' ? 'bg-emerald-100 text-emerald-900' : 'bg-amber-100 text-amber-900'}">
+              ${ord.paymentStatus}
+            </span>
+          </td>
+          <td class="py-3 px-3.5 text-right">
+            ${ord.paymentStatus !== 'Verified'
+              ? `<button onclick="markPaymentVerified('${ord.orderId}')" class="px-3 py-1 bg-obsidian text-paper text-[10px] font-display font-bold uppercase rounded-md">VERIFY RECEIPT</button>`
+              : `<span class="text-[10px] text-mutedink font-semibold">GST Invoice #${ord.orderId.slice(-4)}</span>`}
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    // Returns Dashboard Rendering
+    function updateReturnStatus(returnId, newStatus) {
+      const ret = adminReturns.find(r => r.returnId === returnId);
+      if (!ret) return;
+      ret.status = newStatus;
+      saveAdminData();
+      refreshAllAdminViews();
+      showToast(`Return ${returnId} updated to ${newStatus}`);
+    }
+
+    function renderAdminReturns() {
+      const container = document.getElementById('adminReturnsList');
+      if (!container) return;
+
+      container.innerHTML = adminReturns.map(ret => `
+        <div class="p-4 sm:p-5 rounded-xl bg-paper border border-hairline space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs font-bold text-obsidian">${ret.returnId} <span class="text-mutedink font-normal">(${ret.orderId})</span></span>
+            <span class="px-2.5 py-0.5 rounded bg-amber-100 text-amber-900 text-[10px] font-display font-bold uppercase">${ret.status}</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-obsidian">${ret.productName}</h4>
+            <p class="text-xs text-mutedink mt-0.5">${ret.customerName} • <strong class="text-sage">${ret.type}</strong></p>
+            <p class="text-xs text-charcoal mt-2 p-2.5 bg-white rounded-lg border border-hairline">Reason: ${ret.reason}</p>
+          </div>
+          <div class="pt-2 border-t border-hairline flex items-center justify-between gap-2">
+            <span class="font-display font-extrabold text-xs text-obsidian">Value: ${formatINR(ret.refundAmount)}</span>
+            <div class="flex gap-1.5">
+              <button onclick="updateReturnStatus('${ret.returnId}', 'Exchange Approved')" class="px-2.5 py-1.5 bg-obsidian text-paper text-[10px] font-display font-bold uppercase rounded-lg">APPROVE EXCHANGE</button>
+              <button onclick="updateReturnStatus('${ret.returnId}', 'Refund Settled')" class="px-2.5 py-1.5 bg-white border border-hairline text-obsidian text-[10px] font-display font-bold uppercase rounded-lg hover:border-obsidian">SETTLE REFUND</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Customer Feedbacks Rendering
+    function saveFeedbackReply(fbId) {
+      const input = document.getElementById(`reply-input-${fbId}`);
+      const fb = adminFeedbacks.find(f => f.id === fbId);
+      if (!fb || !input) return;
+      fb.reply = input.value.trim();
+      saveAdminData();
+      renderAdminFeedbacks();
+      showToast('Official brand reply saved!');
+    }
+
+    function renderAdminFeedbacks() {
+      const container = document.getElementById('adminFeedbackList');
+      const overviewFb = document.getElementById('overviewRecentFeedback');
+
+      if (container) {
+        container.innerHTML = adminFeedbacks.map(fb => `
+          <div class="p-4 sm:p-5 rounded-xl bg-paper border border-hairline space-y-3 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-amber-500 text-sm font-bold">${'★'.repeat(fb.rating)}</span>
+                <span class="text-[10px] text-mutedink">${fb.date}</span>
+              </div>
+              <h4 class="font-display font-bold text-sm text-obsidian mt-1">${fb.customerName}</h4>
+              <p class="text-[10px] font-display font-bold uppercase text-sage">${fb.location} • ${fb.productName}</p>
+              <p class="text-xs text-charcoal mt-2.5 leading-relaxed">"${fb.comment}"</p>
+            </div>
+
+            <div class="pt-3 border-t border-hairline space-y-2">
+              ${fb.reply ? `<div class="p-2.5 bg-stonewarm rounded-lg text-[11px] text-obsidian"><strong>Y me Try me Desk:</strong> ${fb.reply}</div>` : ''}
+              <div class="flex gap-2">
+                <input id="reply-input-${fb.id}" type="text" value="${fb.reply || ''}" placeholder="Write official reply..." class="flex-1 px-3 py-1.5 bg-white border border-hairline rounded-lg text-xs" />
+                <button onclick="saveFeedbackReply('${fb.id}')" class="px-3 py-1.5 bg-obsidian text-paper text-[10px] font-display font-bold uppercase rounded-lg">REPLY</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      if (overviewFb) {
+        overviewFb.innerHTML = adminFeedbacks.slice(0, 3).map(fb => `
+          <div class="p-3.5 rounded-xl bg-paper border border-hairline">
+            <div class="flex items-center justify-between">
+              <span class="font-display font-bold text-xs text-obsidian">${fb.customerName}</span>
+              <span class="text-amber-500 text-xs">${'★'.repeat(fb.rating)}</span>
+            </div>
+            <p class="text-[11px] text-mutedink mt-1 line-clamp-2">"${fb.comment}"</p>
+          </div>
+        `).join('');
+      }
+    }
+
+    function refreshAllAdminViews() {
+      const totalRev = adminOrders.reduce((s, o) => s + Number(o.totalPaid || 0), 0);
+      const blockedCount = PRODUCTS.filter(p => p.outOfStock).length;
+      document.getElementById('kpiRevenue').textContent = formatINR(totalRev);
+      document.getElementById('kpiOrders').textContent = adminOrders.length;
+      document.getElementById('kpiSkus').textContent = `${PRODUCTS.length - blockedCount} / ${blockedCount}`;
+      document.getElementById('kpiReturns').textContent = adminReturns.length;
+      document.getElementById('kpiFeedbackCount').textContent = `${adminFeedbacks.length} Verified Reviews`;
+
+      renderAdminCatalogList();
+      renderAdminOrdersTable();
+      renderAdminPaymentsTable();
+      renderAdminReturns();
+      renderAdminFeedbacks();
+    }
+
+    loadAdminData();
+    refreshAllAdminViews();
+  </script>
+</body>
+</html>
